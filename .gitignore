@@ -1,0 +1,15 @@
+# Ignore all executable files
+*.exe
+
+# Ignore compiled files
+*.out
+*.o
+*.obj
+*.dll
+*.class
+
+# Ignore build folders
+build/
+bin/
+Debug/
+Release/
