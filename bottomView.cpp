@@ -29,7 +29,7 @@ void bottomView(Node *root)
         Node *temp = q.front().first;
         int hd = q.front().second;
         q.pop();
-        // Store the latest node at each horizontal distance
+
         mp[hd] = temp->data;
         if (temp->left != NULL)
         {
